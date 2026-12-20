@@ -16,7 +16,7 @@ redirect_from:
       I am a <strong>Ph.D. student at DGIST</strong> (Daegu Gyeongbuk Institute of Science and Technology), advised by Prof. <a href="https://scholar.google.co.kr/citations?hl=ko&user=PHLTD4sAAAAJ">Sang Hyun Park</a>. I received my <strong>B.S. degree in Convergence Engineering from DGIST</strong>.
     </p>
     <p class="home-summary home-summary--research">
-      My research interests include <strong>computer vision</strong> and <strong>medical image analysis</strong>. Currently, I am focusing on <strong>vision-language joint learning</strong> to improve various vision tasks such as detection, segmentation, and classification. I worked as a research intern at <a href="https://www.lgresearch.ai/">LG AI Research</a> from April 2025 to April 2026, and then as a research collaborator from April to July 2026. Since May 2026, I have been a visiting researcher at the <strong>Medical AI Lab, POSTECH</strong>.
+      My research interests include <strong>computer vision</strong> and <strong>medical image analysis</strong>. Currently, I am focusing on <strong>vision-language joint learning</strong> to improve various vision tasks such as detection, segmentation, and classification. I worked as a research intern at <a href="https://www.lgresearch.ai/">LG AI Research</a> from April 2025 to April 2026, and then as a research collaborator from April to July 2026. Since May 2026, I have been a visiting student researcher at the <strong>Medical AI Lab, POSTECH</strong>.
     </p>
     <div class="home-actions">
       <a class="home-action home-action--scholar" href="https://scholar.google.com/citations?user=miAyNeIAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Google Scholar</span></a>
@@ -36,9 +36,9 @@ redirect_from:
   </div>
   <ul class="clean-list dated-list news-list">
     <li><time>2026.12</time><span>&#127881; <strong>One paper accepted</strong> to ICLR 2027 (LiNA).</span></li>
-    <li><time>2026.11</time><span><strong>Three papers</strong> submitted to CVPR 2027 (under review).</span></li>
+    <li><time>2026.11</time><span><strong>Five papers</strong> submitted to CVPR 2027 (two as first author).</span></li>
     <li><time>2026.08</time><span>One paper in preparation for submission to Medical Image Analysis (MedIA).</span></li>
-    <li><time>2026.05</time><span>Started as a <strong>visiting researcher</strong> at the Medical AI Lab, POSTECH.</span></li>
+    <li><time>2026.05</time><span>Started as a <strong>visiting student researcher</strong> at the Medical AI Lab, POSTECH.</span></li>
     <li><time>2026.04</time><span>Completed the research internship and continued as a <strong>research collaborator</strong> at LG AI Research (until 2026.07).</span></li>
     <li><time>2026.04</time><span>One paper under minor revision at IEEE TMI.</span></li>
     <li><time>2026.02</time><span>&#127881; <strong>One paper accepted</strong> to CVPR 2026.</span></li>
@@ -57,7 +57,7 @@ redirect_from:
       <div class="timeline-item__body">
         <img class="org-logo" src="images/logos/postech_mai.png" alt="POSTECH Medical AI Lab logo">
         <div>
-        <strong>Visiting Researcher</strong>
+        <strong>Visiting Student Researcher</strong>
         <p>Medical AI Lab (Prof. Sang Hyun Park), POSTECH, Pohang, Republic of Korea</p>
         </div>
       </div>
@@ -183,6 +183,38 @@ redirect_from:
     <li>
       <div class="paper-venue paper-venue--journal">Diagnostics <span class="paper-venue__year">2022</span></div>
       <div><strong><a href="https://www.mdpi.com/2075-4418/12/2/288">Classification of the Confocal Microscopy Images of Colorectal Tumor and Inflammatory Colitis Mucosa Tissue Using Deep Learning</a></strong><strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Seung Taek Hong, Ihsan Ullah, Eun Sun Kim, Sang Hyun Park<sup>&dagger;</sup></div>
+    </li>
+  </ul>
+</section>
+
+<section class="home-section" id="under-review">
+  <div class="section-heading section-heading--left">
+    <h2>Under Review</h2>
+  </div>
+  <ul class="pub-list">
+    <li>
+      <div class="paper-venue paper-venue--journal">TMI <span class="paper-venue__year">Minor Rev.</span></div>
+      <div><strong>Distribution-guided Nuclei Discovery for Annotation-free Nuclei Segmentation</strong><strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Seunghun Lee, Hyun Namgung, Siwoo Nam, Ehsan Adeli, Sunghoon Im, Sang Hyun Park</div>
+    </li>
+    <li>
+      <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
+      <div><strong>ReFiST: Residual Field Generation for Spatial Transcriptomics from Histology Images</strong><strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Hyun Namgung, Sang Hyun Park</div>
+    </li>
+    <li>
+      <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
+      <div><strong>PathRet: Benchmarking Whole-Slide Image Retrieval Beyond Label Agreement</strong><strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Yeongsu Kim, Sion An, Jaehyeon Ha, Dae Cheol Kim, Sang Hyun Park</div>
+    </li>
+    <li>
+      <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
+      <div><strong>FindPairs: Can a Pathology Report Find Patients with the Same Findings?</strong>Jaehyeon Ha, Hyun Namgung, <strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Dae Cheol Kim, Sang Hyun Park</div>
+    </li>
+    <li>
+      <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
+      <div><strong>Routing Experts by the Brain for Neural Visual Decoding</strong>Sion An, Euijin Jung, Heejung Park, <strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Sang Hyun Park</div>
+    </li>
+    <li>
+      <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
+      <div><strong>TRACK: Tissue Response-Aware Control with Kinematics for Surgical Video Generation</strong>Kyeong-Hwan Moon, <strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Soopil Kim, Sang Hyun Park</div>
     </li>
   </ul>
 </section>

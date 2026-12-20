@@ -12,5 +12,8 @@ main:
   - title: "Publications"
     url: "/#publications"
 
+  - title: "Under Review"
+    url: "/#under-review"
+
   - title: "Projects"
     url: "/#projects"
