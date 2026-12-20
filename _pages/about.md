@@ -19,10 +19,10 @@ redirect_from:
       My research interests include <strong>computer vision</strong> and <strong>medical image analysis</strong>. Currently, I am focusing on <strong>vision-language joint learning</strong> to improve various vision tasks such as detection, segmentation, and classification. I worked as a research intern at <a href="https://www.lgresearch.ai/">LG AI Research</a> from April 2025 to April 2026, and then as a research collaborator from April to July 2026. Since May 2026, I have been a visiting student researcher at the <strong>Medical AI Lab, POSTECH</strong>.
     </p>
     <div class="home-actions">
+      <a class="home-action home-action--cv" href="/Jaehoon_Jeong_CV_261221.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i><span>CV</span></a>
       <a class="home-action home-action--scholar" href="https://scholar.google.com/citations?user=miAyNeIAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Google Scholar</span></a>
       <a class="home-action home-action--github" href="https://github.com/Jae-Hoon-Jeong"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a>
       <a class="home-action home-action--linkedin" href="https://www.linkedin.com/in/jaehoon-jeong-960213jjh"><i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a>
-      <a class="home-action home-action--email" href="mailto:j.hoon@dgist.ac.kr"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a>
     </div>
   </div>
   <div class="home-hero__image">
