@@ -36,7 +36,7 @@ redirect_from:
   </div>
   <ul class="clean-list dated-list news-list">
     <li><time>2026.12</time><span>&#127881; <strong>One paper accepted</strong> to ICLR 2027 (LiNA).</span></li>
-    <li><time>2026.11</time><span><strong>Five papers</strong> submitted to CVPR 2027 (two as first author).</span></li>
+    <li><time>2026.11</time><span><strong>Five papers</strong> submitted to CVPR 2027 (three as first or co-first author).</span></li>
     <li><time>2026.08</time><span>One paper in preparation for submission to Medical Image Analysis (MedIA).</span></li>
     <li><time>2026.05</time><span>Started as a <strong>visiting student researcher</strong> at the Medical AI Lab, POSTECH.</span></li>
     <li><time>2026.04</time><span>Completed the research internship and continued as a <strong>research collaborator</strong> at LG AI Research (until 2026.07).</span></li>
@@ -191,6 +191,7 @@ redirect_from:
   <div class="section-heading section-heading--left">
     <h2>Under Review</h2>
   </div>
+  <p class="paper-author-legend"><span><sup>*</sup> Co-first author</span></p>
   <ul class="pub-list">
     <li>
       <div class="paper-venue paper-venue--journal">TMI <span class="paper-venue__year">Minor Rev.</span></div>
@@ -206,15 +207,15 @@ redirect_from:
     </li>
     <li>
       <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
+      <div><strong>TRACK: Tissue Response-Aware Control with Kinematics for Surgical Video Generation</strong>Kyeong-Hwan Moon<sup>*</sup>, <strong style="display:inline"><u>Jaehoon Jeong</u></strong><sup>*</sup>, Soopil Kim, Sang Hyun Park</div>
+    </li>
+    <li>
+      <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
       <div><strong>FindPairs: Can a Pathology Report Find Patients with the Same Findings?</strong>Jaehyeon Ha, Hyun Namgung, <strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Dae Cheol Kim, Sang Hyun Park</div>
     </li>
     <li>
       <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
       <div><strong>Routing Experts by the Brain for Neural Visual Decoding</strong>Sion An, Euijin Jung, Heejung Park, <strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Sang Hyun Park</div>
-    </li>
-    <li>
-      <div class="paper-venue paper-venue--cvpr-review">CVPR <span class="paper-venue__year">2027</span></div>
-      <div><strong>TRACK: Tissue Response-Aware Control with Kinematics for Surgical Video Generation</strong>Kyeong-Hwan Moon, <strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Soopil Kim, Sang Hyun Park</div>
     </li>
   </ul>
 </section>
