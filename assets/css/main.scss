@@ -885,6 +885,10 @@ $scroll_offset : 2em;
     color: #4b3f8a;
 }
 
+.pub-list--plain li {
+    grid-template-columns: minmax(0, 1fr);
+}
+
 .plain-list li {
     grid-template-columns: minmax(0, 1fr);
 }
