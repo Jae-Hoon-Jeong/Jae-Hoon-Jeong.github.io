@@ -192,23 +192,29 @@ redirect_from:
     <h2>Under Review</h2>
   </div>
   <p class="paper-author-legend"><span><sup>*</sup> Co-first author</span></p>
-  <ul class="pub-list pub-list--plain">
+  <ul class="pub-list">
     <li>
+      <div class="paper-venue paper-venue--cvpr-review">Minor Revision</div>
       <div><strong>Distribution-guided Nuclei Discovery for Annotation-free Nuclei Segmentation</strong><strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Seunghun Lee, Hyun Namgung, Siwoo Nam, Ehsan Adeli, Sunghoon Im, Sang Hyun Park</div>
     </li>
     <li>
+      <div class="paper-venue paper-venue--cvpr-review">Under Review</div>
       <div><strong>ReFiST: Residual Field Generation for Spatial Transcriptomics from Histology Images</strong><strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Hyun Namgung, Sang Hyun Park</div>
     </li>
     <li>
+      <div class="paper-venue paper-venue--cvpr-review">Under Review</div>
       <div><strong>PathRet: Benchmarking Whole-Slide Image Retrieval Beyond Label Agreement</strong><strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Yeongsu Kim, Sion An, Jaehyeon Ha, Dae Cheol Kim, Sang Hyun Park</div>
     </li>
     <li>
+      <div class="paper-venue paper-venue--cvpr-review">Under Review</div>
       <div><strong>TRACK: Tissue Response-Aware Control with Kinematics for Surgical Video Generation</strong>Kyeong-Hwan Moon<sup>*</sup>, <strong style="display:inline"><u>Jaehoon Jeong</u></strong><sup>*</sup>, Soopil Kim, Sang Hyun Park</div>
     </li>
     <li>
+      <div class="paper-venue paper-venue--cvpr-review">Under Review</div>
       <div><strong>FindPairs: Can a Pathology Report Find Patients with the Same Findings?</strong>Jaehyeon Ha, Hyun Namgung, <strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Dae Cheol Kim, Sang Hyun Park</div>
     </li>
     <li>
+      <div class="paper-venue paper-venue--cvpr-review">Under Review</div>
       <div><strong>Routing Experts by the Brain for Neural Visual Decoding</strong>Sion An, Euijin Jung, Heejung Park, <strong style="display:inline"><u>Jaehoon Jeong</u></strong>, Sang Hyun Park</div>
     </li>
   </ul>
