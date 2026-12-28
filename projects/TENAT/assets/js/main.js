@@ -383,20 +383,20 @@
   const best = vals => Math.max(...vals.filter(v => typeof v === 'number').map(v => +v.toFixed(2)));
   const cell = (v, m, extra) => `<td class="num${extra ? ' ' + extra : ''}">${typeof v === 'number' && +v.toFixed(2) === m ? '<strong>' + fmt(v) + '</strong>' : fmt(v)}</td>`;
   const th = (h, cls) => `<th${cls ? ' class="' + cls + '"' : ''}>${h}</th>`;
-  function nameCell(x) { return `<td>${x.method}${x.group !== 'SENA' && x.sub ? '<div class="cfg">' + x.sub + '</div>' : ''}</td>`; }
+  function nameCell(x) { return `<td>${x.method}${x.group !== 'TENAT' && x.sub ? '<div class="cfg">' + x.sub + '</div>' : ''}</td>`; }
   function render() {
     const V = VIEWS[view]; note.innerHTML = V.note; tog.hidden = view !== 'organ';
-    const rows = d.rows.filter(x => x.group !== 'SENA').concat(d.rows.filter(x => x.group === 'SENA'));   // manuscript order: comparisons, then SENA Eff/Cls/Seg/Full
+    const rows = d.rows.filter(x => x.group !== 'TENAT').concat(d.rows.filter(x => x.group === 'TENAT'));   // manuscript order: comparisons, then TENAT Eff/Cls/Seg/Full
     if (view === 'organ') {
       const organs = Object.keys(rows[0].organ[metric]);
-      head.innerHTML = '<tr>' + th('Tissue') + rows.map(x => th(x.method, 'num' + (x.group === 'SENA' ? ' sena-col' : ''))).join('') + '</tr>';
-      const rowB = vals => { const m = best(vals); return vals.map((v, i) => cell(v, m, rows[i].group === 'SENA' ? 'sena-col' : '')).join(''); };
+      head.innerHTML = '<tr>' + th('Tissue') + rows.map(x => th(x.method, 'num' + (x.group === 'TENAT' ? ' tenat-col' : ''))).join('') + '</tr>';
+      const rowB = vals => { const m = best(vals); return vals.map((v, i) => cell(v, m, rows[i].group === 'TENAT' ? 'tenat-col' : '')).join(''); };
       body.innerHTML = organs.map(o => '<tr><td>' + o.replace('_', ' ').replace('HeadNeck', 'Head &amp; neck') + '</td>' + rowB(rows.map(x => x.organ[metric][o])) + '</tr>').join('')
         + '<tr class="grp-start"><td>Average</td>' + rowB(rows.map(x => x.overview[metric])) + '</tr>';
     } else {
       head.innerHTML = '<tr>' + th('Method') + V.cols.map(c => th(c[1] + ' ↑', 'num')).join('') + '</tr>';
       const val = (x, c) => x[c[2] || V.key][c[0]], colBest = V.cols.map(c => best(rows.map(x => val(x, c))));
-      body.innerHTML = rows.map((x, i) => `<tr class="${x.group === 'SENA' ? 'sena' : ''}${i > 0 && x.group !== rows[i - 1].group ? ' grp-start' : ''}">` + nameCell(x) + V.cols.map((c, j) => cell(val(x, c), colBest[j])).join('') + '</tr>').join('');
+      body.innerHTML = rows.map((x, i) => `<tr class="${x.group === 'TENAT' ? 'tenat' : ''}${i > 0 && x.group !== rows[i - 1].group ? ' grp-start' : ''}">` + nameCell(x) + V.cols.map((c, j) => cell(val(x, c), colBest[j])).join('') + '</tr>').join('');
     }
     if (V.lit) {
       litBox.hidden = false; const L = d.literature[V.lit];

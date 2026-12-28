@@ -79,3 +79,9 @@ Notes
 Illustration of ground-truth contours only; no model output. Generation record, file sizes and SHA-256:
 `projectpage_essets/projects/sena_nbe/PROVENANCE.md`, section `v2/fourier`.
 Attribution shown on the page: "Nuclei from PanNuke Fold 3 (Gamper et al.), CC BY-NC-SA 4.0."
+
+## 2026-12-29 rename to TENAT
+
+`assets/img/tumour_panel_training_data_46_tenat.jpg` is `tumour_panel_training_data_46_v3.jpg` (asset repository, `v2/paip/figs/`) with
+the two panel titles "SENA Eff" and "SENA Cls" redrawn as "TENAT Eff" and "TENAT Cls". Nothing else was changed.
+PAIP2020, Seoul National University Hospital, CC BY-NC 4.0.

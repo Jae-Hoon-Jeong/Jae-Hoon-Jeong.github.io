@@ -2,7 +2,7 @@
 layout: null
 sitemap: false
 ---
-# TODO (projects/SENA)
+# TODO (projects/TENAT)
 
 - [ ] Content: title, authors, summary, figures (after publication decisions).
 - [x] Demo slides with clear licence (OpenSlide CMU-1/CMU-2, CC0; see ASSET_PROVENANCE.md).

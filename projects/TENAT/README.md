@@ -2,7 +2,7 @@
 
 Static project page, kept separate from the manuscript and code repositories.
 Status: **PAIP2020 demo viewer: Raw H&E, pathologist Whole Tumor Area (GT) and nucleus predictions (Eff / Cls / Seg / Full) with a confidence threshold.**
-Title and authors are withheld. Not for clinical or diagnostic use.
+Title and authors are shown; the paper, code and weights are not released yet. Not for clinical or diagnostic use.
 
 ## Structure
 ```
@@ -36,11 +36,13 @@ Overlays are produced offline by the deployed model; the page only draws them.
 4. Record the producing model version and commit in the overlay's `model` field and in `ASSET_PROVENANCE.md`.
 
 ## Live page
-https://jae-hoon-jeong.github.io/projects/SENA/ (`noindex` is set; excluded from sitemap.xml.)
+https://jae-hoon-jeong.github.io/projects/TENAT/ (`noindex` is set; excluded from sitemap.xml.)
 
-Hosted inside the personal site repository under `projects/SENA/`. All CSS/JS/data are project-local
+Hosted inside the personal site repository under `projects/TENAT/`. All CSS/JS/data are project-local
 relative paths; the site-wide Jekyll configuration and theme are not used by this page.
 
 ## Tile hosting
 PAIP web-display Deep Zoom tiles, GT and overlays are served from
 https://jae-hoon-jeong.github.io/projectpage_essets/projects/sena_nbe/v2/paip/ (versioned path).
+
+Renamed from `projects/SENA/` on 2026-12-29; the old address redirects here (`projects/SENA/index.html`).

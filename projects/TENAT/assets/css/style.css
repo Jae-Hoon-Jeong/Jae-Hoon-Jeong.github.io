@@ -1,4 +1,4 @@
-/* SENA project page: quiet technical shell; colour reserved for data layers. */
+/* TENAT project page: quiet technical shell; colour reserved for data layers. */
 :root {
   --bg: #fafafa; --surface: #ffffff; --fg: #171717; --fg2: #555555; --muted: #8a8a8a; --line: #eaeaea; --line2: #d4d4d4;
   --ink: #171717; --focus: #0070f3; --link: #0284c7;
@@ -175,7 +175,7 @@ input[type=range] { width: 100%; accent-color: var(--ink); height: 28px; }
 .side-note { margin: .2rem 0 0 1.5rem; font-size: .74rem; line-height: 1.35; color: var(--muted); }
 .bench-table tbody tr.grp-start td { border-top: 1px solid var(--fg); }
 .bench-table tbody tr:has(+ tr.grp-line) td { border-bottom-color: var(--fg); }
-.bench-table tbody tr.sena td { background: color-mix(in srgb, var(--fg) 3%, transparent); }
+.bench-table tbody tr.tenat td { background: color-mix(in srgb, var(--fg) 3%, transparent); }
 .bench-table .cfg { color: var(--muted); font-weight: 400; font-size: .78rem; }
 .bench-table abbr { text-decoration: underline dotted; cursor: help; }
 .table-note { font-size: .78rem; color: var(--muted); line-height: 1.45; margin-top: .6rem; }
@@ -189,7 +189,7 @@ input[type=range] { width: 100%; accent-color: var(--ink); height: 28px; }
 .cost-head { margin: 1.6rem 0 .5rem; }
 .bench-table th.perf, .bench-table td.perf { border-left: 1px solid var(--line); }
 .tumour-fig { margin: 1.4rem 0 0; } .tumour-fig img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; } .tumour-fig figcaption { font-size: .82rem; color: var(--muted); margin-top: .5rem; }
-.bench-table th.sena-col, .bench-table td.sena-col { background: color-mix(in srgb, var(--fg) 6%, transparent); }
+.bench-table th.tenat-col, .bench-table td.tenat-col { background: color-mix(in srgb, var(--fg) 6%, transparent); }
 
 /* accuracy-efficiency frontier */
 .pareto-fig { margin: .6rem 0 0; }
@@ -239,15 +239,3 @@ input[type=range] { width: 100%; accent-color: var(--ink); height: 28px; }
 @media (max-width: 559px) { .res-grid { grid-template-columns: 1fr; } }
 .paip-table td:nth-child(6), .paip-table td:nth-child(7) { white-space: normal; font-size: .82rem; color: var(--fg2); }
 .paip-table td:nth-child(6) { min-width: 13rem; } .paip-table td:nth-child(7) { min-width: 8rem; }
-
-/* Claims (#claims) */
-.cl-list { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: .6rem; max-width: 980px; }
-.cl-item { display: grid; grid-template-columns: 2rem 1fr; gap: .5rem; border: 1px solid var(--line2); border-radius: 6px; padding: .8rem .9rem; background: var(--surface); }
-.cl-item h3 { margin: 0 0 .35rem; font-size: .96rem; }
-.cl-item p { margin: 0 0 .4rem; font-size: .88rem; color: var(--fg2); }
-.cl-n { font: 600 1rem var(--mono); color: var(--ink); }
-.cl-key { border-color: var(--ink); }
-.cl-formula { font: 500 .84rem var(--mono); color: var(--ink) !important; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: .4rem .6rem; display: inline-block; }
-.cl-hyp { border-style: dashed; }
-.cl-tag { font: 500 .66rem var(--mono); color: var(--muted); border: 1px dashed var(--muted); border-radius: 999px; padding: .08rem .45rem; margin-left: .3rem; vertical-align: .1em; white-space: nowrap; }
-@media (max-width: 720px) { .cl-item { grid-template-columns: 1fr; gap: .2rem; } .cl-formula { display: block; } }
